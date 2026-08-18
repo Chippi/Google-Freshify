@@ -1,3 +1,5 @@
+
+
 # Google Freshify
 ⭐️ Star us on GitHub — it helps!
 
@@ -18,4 +20,4 @@ Google Freshify is a quick & powerful date filtering extension for Google Search
 - Saved settings
 - Quick & Powerful
 - Beautiful UI
-- Quick date filtering query commands
+- Quick date filtering query commands (e.g. `|1y`)
